@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/9b75e3a3-4072-47cf-8a37-7bfbb5feb87b
 
 ## Tela Main
 A tela Main será a primeira tela do nosso aplicativo. Como tela principal, irá abrigar os cards principais, onde cada card irá direcionar para um aspecto da cultura japonesa
-
+### Widgets:
 ## Tela Culinária
 A Tela culinária irá apresentar ao usuário um pouco da culinária japonesa, juntamente com recomendações de restaurantes em São Paulo
 ## Tela História
